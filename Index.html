@@ -1,0 +1,1035 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Monicca Loves Chips | Fresh Food & Great Vibes</title>
+
+<meta name="description" content="Welcome to Monicca Loves Chips. Enjoy affordable chips and delicious hotdogs. Order through WhatsApp.">
+
+<style>
+:root {
+  --yellow: #ffc928;
+  --red: #e63932;
+  --black: #111111;
+  --cream: #fff8e9;
+  --white: #ffffff;
+  --green: #168c4b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: var(--black);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+header {
+  background: var(--black);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 4px solid var(--yellow);
+}
+
+nav {
+  min-height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: var(--yellow);
+  font-size: 24px;
+  font-weight: 1000;
+  text-decoration: none;
+}
+
+.logo span {
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: var(--yellow);
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 900;
+  border: none;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.yellow-btn {
+  background: var(--yellow);
+  color: var(--black);
+}
+
+.black-btn {
+  background: var(--black);
+  color: white;
+}
+
+.red-btn {
+  background: var(--red);
+  color: white;
+}
+
+/* HERO */
+
+.hero {
+  background: var(--yellow);
+  padding: 75px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 7vw, 82px);
+  line-height: .98;
+  font-weight: 1000;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: white;
+  text-shadow: 3px 4px 0 black;
+}
+
+.hero p {
+  font-size: 19px;
+  margin-bottom: 25px;
+}
+
+.hero-image {
+  background: white;
+  border: 5px solid white;
+  border-radius: 20px;
+  box-shadow: 12px 12px 0 black;
+  padding: 8px;
+}
+
+.hero-image svg {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 75px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 1000;
+}
+
+.section-title p {
+  color: #666;
+}
+
+/* MENU */
+
+.menu {
+  background: white;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.menu-card {
+  background: var(--cream);
+  border: 2px solid #f0d88f;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  transition: .3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px #0002;
+}
+
+.food-icon {
+  height: 140px;
+  background: #fff0c5;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 75px;
+  margin-bottom: 15px;
+}
+
+.menu-card h3 {
+  font-size: 22px;
+}
+
+.menu-card p {
+  color: #666;
+  min-height: 48px;
+  font-size: 14px;
+}
+
+.price {
+  font-size: 34px;
+  font-weight: 1000;
+  color: var(--red);
+  margin: 12px 0;
+}
+
+.menu-card button {
+  width: 100%;
+}
+
+.hotdog-picture {
+  width: 100%;
+  height: 140px;
+  background: #fff0c5;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.hotdog-picture svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ABOUT */
+
+.about {
+  background: var(--black);
+  color: white;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about h2 {
+  font-size: 38px;
+  color: var(--yellow);
+  margin-bottom: 20px;
+}
+
+.about p {
+  color: #ddd;
+  margin-bottom: 15px;
+}
+
+.founders-photo {
+  width: 100%;
+  border: 4px solid var(--yellow);
+  border-radius: 18px;
+  display: block;
+}
+
+.founder-caption {
+  color: var(--yellow);
+  font-weight: bold;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.founder-card {
+  background: #222;
+  border-left: 4px solid var(--yellow);
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 18px;
+}
+
+.founder-card h3 {
+  color: var(--yellow);
+  margin-bottom: 8px;
+}
+
+.founder-card ul {
+  padding-left: 20px;
+  color: #eee;
+  font-size: 14px;
+}
+
+/* LOCATION */
+
+.location {
+  background: var(--yellow);
+  text-align: center;
+}
+
+.location h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.location p {
+  font-size: 19px;
+  font-weight: bold;
+}
+
+/* ORDER */
+
+.order-section {
+  background: #171717;
+  color: white;
+}
+
+.order-box {
+  max-width: 680px;
+  background: white;
+  color: black;
+  padding: 32px;
+  margin: auto;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px #0004;
+}
+
+.order-box h2 {
+  font-size: 30px;
+}
+
+.order-box > p {
+  color: #666;
+  margin-bottom: 22px;
+}
+
+.form-group {
+  margin-bottom: 17px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 7px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid var(--yellow);
+}
+
+.total {
+  background: #fff1c5;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+  font-size: 22px;
+  font-weight: 1000;
+  margin: 20px 0;
+}
+
+.whatsapp-btn {
+  width: 100%;
+  background: var(--green);
+  color: white;
+  border: none;
+  padding: 17px;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.whatsapp-btn:hover {
+  background: #116c39;
+}
+
+/* CONTACT */
+
+.contact {
+  background: var(--red);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.contact p {
+  margin-bottom: 22px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #090909;
+  color: white;
+  text-align: center;
+  padding: 28px 0;
+  font-size: 14px;
+}
+
+footer strong {
+  color: var(--yellow);
+}
+
+/* MOBILE */
+
+@media(max-width: 850px) {
+
+  .hero-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  nav {
+    justify-content: center;
+    padding: 15px 0;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+}
+
+@media(max-width: 520px) {
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 50px 0;
+  }
+
+  .order-box {
+    padding: 22px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+<nav class="container">
+
+<a href="#home" class="logo">
+MONICCA <span>LOVES CHIPS.</span>
+</a>
+
+<div class="nav-links">
+<a href="#home">HOME</a>
+<a href="#menu">MENU</a>
+<a href="#about">ABOUT</a>
+<a href="#location">LOCATION</a>
+<a href="#order">ORDER</a>
+</div>
+
+<a href="https://wa.me/27711012818"
+class="btn yellow-btn" target="_blank">
+WHATSAPP
+</a>
+
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="container hero-grid">
+
+<div>
+
+<p><b>GOOD FOOD. GREAT VIBES.</b></p>
+
+<h1>
+GOOD CHIPS.<br>
+<span>GOOD VIBES.</span>
+</h1>
+
+<p>
+Welcome to Monicca Loves Chips!
+Enjoy delicious, freshly prepared and
+affordable food made with love.
+</p>
+
+<a href="#menu" class="btn black-btn">
+EXPLORE OUR MENU →
+</a>
+
+</div>
+
+<!-- HOTDOG ILLUSTRATION -->
+
+<div class="hero-image">
+
+<svg viewBox="0 0 600 400"
+xmlns="http://www.w3.org/2000/svg">
+
+<rect width="600" height="400" rx="20"
+fill="#fff0c5"/>
+
+<ellipse cx="300" cy="325" rx="225" ry="28"
+fill="#d7b36b"/>
+
+<g transform="rotate(-9 300 200)">
+
+<rect x="75" y="155" width="450" height="130"
+rx="65" fill="#e9a43b"/>
+
+<rect x="95" y="170" width="410" height="100"
+rx="50" fill="#ffd88a"/>
+
+<rect x="105" y="183" width="390" height="65"
+rx="32" fill="#9e321e"/>
+
+<path d="M120 205 Q160 170 200 207
+T280 207 T360 207 T440 207 T490 205"
+fill="none" stroke="#f5bd35"
+stroke-width="12" stroke-linecap="round"/>
+
+<path d="M125 224 Q170 255 215 220
+T305 220 T395 220 T475 222"
+fill="none" stroke="#e63932"
+stroke-width="10" stroke-linecap="round"/>
+
+<g fill="#f5bd35">
+<ellipse cx="185" cy="185" rx="16" ry="7"/>
+<ellipse cx="270" cy="182" rx="17" ry="7"/>
+<ellipse cx="360" cy="184" rx="16" ry="7"/>
+<ellipse cx="440" cy="185" rx="17" ry="7"/>
+</g>
+
+</g>
+
+<text x="300" y="365"
+font-size="24" text-anchor="middle"
+font-weight="bold" fill="#111">
+HOTDOG LOVERS!
+</text>
+
+</svg>
+
+</div>
+
+</div>
+</section>
+
+<!-- MENU -->
+
+<section class="menu" id="menu">
+
+<div class="container">
+
+<div class="section-title">
+<h2>OUR MENU 🍟</h2>
+<p>Big flavour. Affordable prices.</p>
+</div>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+
+<div class="food-icon">🍟</div>
+
+<h3>Small Chips</h3>
+
+<p>Perfect for a quick snack.</p>
+
+<div class="price">R20</div>
+
+<button class="btn black-btn"
+onclick="addItem('small')">
+ORDER SMALL
+</button>
+
+</div>
+
+<div class="menu-card">
+
+<div class="food-icon">🍟</div>
+
+<h3>Medium Chips</h3>
+
+<p>A little more to enjoy.</p>
+
+<div class="price">R44</div>
+
+<button class="btn black-btn"
+onclick="addItem('medium')">
+ORDER MEDIUM
+</button>
+
+</div>
+
+<div class="menu-card">
+
+<div class="food-icon">🍟</div>
+
+<h3>Large Chips</h3>
+
+<p>For serious chip lovers.</p>
+
+<div class="price">R55</div>
+
+<button class="btn black-btn"
+onclick="addItem('large')">
+ORDER LARGE
+</button>
+
+</div>
+
+<div class="menu-card">
+
+<div class="hotdog-picture">
+
+<svg viewBox="0 0 300 150"
+xmlns="http://www.w3.org/2000/svg">
+
+<rect width="300" height="150"
+rx="12" fill="#fff0c5"/>
+
+<g transform="rotate(-8 150 75)">
+
+<rect x="20" y="47" width="260"
+height="65" rx="32" fill="#e9a43b"/>
+
+<rect x="32" y="54" width="236"
+height="49" rx="25" fill="#ffd88a"/>
+
+<rect x="38" y="61" width="224"
+height="34" rx="17" fill="#9e321e"/>
+
+<path d="M45 68 Q75 40 105 69
+T165 69 T225 69 T260 68"
+fill="none" stroke="#ffc928"
+stroke-width="8" stroke-linecap="round"/>
+
+<path d="M45 84 Q80 110 115 83
+T185 83 T255 83"
+fill="none" stroke="#e63932"
+stroke-width="6" stroke-linecap="round"/>
+
+</g>
+</svg>
+
+</div>
+
+<h3>Hotdog</h3>
+
+<p>Bun, wors, fried onions, mustard and tomato sauce.</p>
+
+<div class="price">R35</div>
+
+<button class="btn red-btn"
+onclick="addItem('hotdog')">
+ORDER HOTDOG
+</button>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT AND FOUNDERS -->
+
+<section class="about" id="about">
+
+<div class="container about-grid">
+
+<div>
+
+<h2>OUR STORY.</h2>
+
+<p>
+At Monicca Loves Chips, we believe
+good food should be affordable
+and enjoyable.
+</p>
+
+<p>
+Our restaurant was started with
+passion, ambition and a love for
+delicious food.
+</p>
+
+<div class="founder-card">
+
+<h3>Madiba Katlego — Founder</h3>
+
+<ul>
+<li>Originally from Ivypark.</li>
+<li>Attended Taxila Secondary School.</li>
+<li>Graduated from the University of Limpopo.</li>
+<li>Started Monicca Loves Chips.</li>
+</ul>
+
+</div>
+
+<div class="founder-card">
+
+<h3>Khomotso Maponya — Co-Founder & Head Chef</h3>
+
+<ul>
+<li>Originally from Lenyenye.</li>
+<li>One of the restaurant's head chefs.</li>
+<li>Helps prepare delicious meals for customers.</li>
+</ul>
+
+</div>
+
+</div>
+
+<div>
+
+<img
+class="founders-photo"
+alt="Monicca Loves Chips founders"
+src="data:image/jpeg;base64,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1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SX1j7r+0l9Y+6/tJfWPuv7SXj9v8A9j//Z"
+/>
+
+<p class="founder-caption">
+Khomotso Maponya — LEFT, wearing cap.<br>
+Madiba Katlego — RIGHT, without cap.
+</p>
+
+</div>
+</div>
+</section>
+
+<!-- LOCATION -->
+
+<section class="location" id="location">
+
+<div class="container">
+
+<h2>📍 FIND US HERE</h2>
+
+<p>31 Thyme Street Ext 17</p>
+
+<p>MONICCA LOVES CHIPS</p>
+
+</div>
+
+</section>
+
+<!-- ORDER -->
+
+<section class="order-section" id="order">
+
+<div class="container">
+
+<div class="section-title">
+<h2>PLACE YOUR ORDER</h2>
+<p style="color:white">Choose your favourite food!</p>
+</div>
+
+<div class="order-box">
+
+<h2>YOUR ORDER 🛒</h2>
+<p>Complete your details below.</p>
+
+<form id="orderForm">
+
+<div class="form-group">
+<label for="customer">Your Name</label>
+<input type="text" id="customer"
+placeholder="Enter your name" required>
+</div>
+
+<div class="form-group">
+<label for="small">Small Chips — R20</label>
+<input type="number" id="small"
+min="0" step="1" value="0">
+</div>
+
+<div class="form-group">
+<label for="medium">Medium Chips — R44</label>
+<input type="number" id="medium"
+min="0" step="1" value="0">
+</div>
+
+<div class="form-group">
+<label for="large">Large Chips — R55</label>
+<input type="number" id="large"
+min="0" step="1" value="0">
+</div>
+
+<div class="form-group">
+<label for="hotdog">Hotdogs — R35</label>
+<input type="number" id="hotdog"
+min="0" step="1" value="0">
+</div>
+
+<div class="form-group">
+<label for="collection">Order Preference</label>
+<select id="collection" required>
+<option value="">Choose preference</option>
+<option>Collection</option>
+<option>Delivery (confirm availability and fee)</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="notes">Additional Instructions</label>
+<textarea id="notes" rows="3"
+placeholder="Any special requests?"></textarea>
+</div>
+
+<div class="total">
+<span>TOTAL:</span>
+<span id="total">R0</span>
+</div>
+
+<button type="submit" class="whatsapp-btn">
+SEND ORDER VIA WHATSAPP
+</button>
+
+</form>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+<div class="container">
+
+<h2>READY FOR SOME CHIPS?</h2>
+
+<p>
+Your next favourite snack is only
+one WhatsApp message away!
+</p>
+
+<a href="https://wa.me/27711012818"
+class="btn yellow-btn"
+target="_blank">
+CHAT WITH US
+</a>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+<p>
+© <span id="year"></span>
+<strong>MONICCA LOVES CHIPS.</strong>
+All Rights Reserved.
+</p>
+
+<p>31 Thyme Street Ext 17</p>
+
+<p>Made with love for chip lovers ❤️</p>
+
+</div>
+
+</footer>
+
+<script>
+
+const prices = {
+  small: 20,
+  medium: 44,
+  large: 55,
+  hotdog: 35
+};
+
+const names = {
+  small: "Small Chips",
+  medium: "Medium Chips",
+  large: "Large Chips",
+  hotdog: "Hotdogs"
+};
+
+function quantity(id) {
+  const input = document.getElementById(id);
+  const amount = Math.max(
+    0,
+    Math.floor(Number(input.value) || 0)
+  );
+  input.value = amount;
+  return amount;
+}
+
+function calculateTotal() {
+  let total = 0;
+
+  for (const id in prices) {
+    total += quantity(id) * prices[id];
+  }
+
+  document.getElementById("total").textContent =
+    "R" + total;
+
+  return total;
+}
+
+function addItem(id) {
+  const input = document.getElementById(id);
+
+  input.value = quantity(id) + 1;
+
+  calculateTotal();
+
+  document.getElementById("order")
+    .scrollIntoView({behavior: "smooth"});
+}
+
+Object.keys(prices).forEach(id => {
+  document.getElementById(id)
+    .addEventListener("input", calculateTotal);
+});
+
+document.getElementById("orderForm")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const customer =
+    document.getElementById("customer").value.trim();
+
+  const collection =
+    document.getElementById("collection").value;
+
+  const notes =
+    document.getElementById("notes").value.trim();
+
+  const total = calculateTotal();
+
+  if (!customer || !collection) {
+    alert("Please complete your details.");
+    return;
+  }
+
+  if (total <= 0) {
+    alert("Please select at least one item.");
+    return;
+  }
+
+  const items = Object.keys(prices)
+    .filter(id => quantity(id) > 0)
+    .map(id =>
+      names[id] + ": " +
+      quantity(id) + " x R" +
+      prices[id] + " = R" +
+      (quantity(id) * prices[id])
+    );
+
+  const message = [
+    "HELLO MONICCA LOVES CHIPS!",
+    "",
+    "NEW CUSTOMER ORDER",
+    "Customer: " + customer,
+    "",
+    "ORDER DETAILS:",
+    ...items,
+    "",
+    "TOTAL: R" + total,
+    "Preference: " + collection,
+    "Instructions: " + (notes || "None"),
+    "",
+    "Please confirm my order. Thank you!"
+  ].join("\n");
+
+  const url =
+    "https://wa.me/27711012818?text=" +
+    encodeURIComponent(message);
+
+  window.open(url, "_blank");
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+calculateTotal();
+
+</script>
+
+</body>
+</html>
